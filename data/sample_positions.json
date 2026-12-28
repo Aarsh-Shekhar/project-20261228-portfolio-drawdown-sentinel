@@ -1,0 +1,146 @@
+[
+  {
+    "id": "position-001",
+    "exposure": 62143,
+    "signal": 0.734,
+    "urgency": 2
+  },
+  {
+    "id": "position-002",
+    "exposure": 60571,
+    "signal": 0.941,
+    "urgency": 5
+  },
+  {
+    "id": "position-003",
+    "exposure": 31195,
+    "signal": 0.67,
+    "urgency": 1
+  },
+  {
+    "id": "position-004",
+    "exposure": 74998,
+    "signal": 0.674,
+    "urgency": 7
+  },
+  {
+    "id": "position-005",
+    "exposure": 48495,
+    "signal": 0.574,
+    "urgency": 4
+  },
+  {
+    "id": "position-006",
+    "exposure": 34508,
+    "signal": 0.524,
+    "urgency": 5
+  },
+  {
+    "id": "position-007",
+    "exposure": 12226,
+    "signal": 0.685,
+    "urgency": 2
+  },
+  {
+    "id": "position-008",
+    "exposure": 1392,
+    "signal": 0.303,
+    "urgency": 8
+  },
+  {
+    "id": "position-009",
+    "exposure": 44153,
+    "signal": 0.738,
+    "urgency": 9
+  },
+  {
+    "id": "position-010",
+    "exposure": 71349,
+    "signal": 0.488,
+    "urgency": 4
+  },
+  {
+    "id": "position-011",
+    "exposure": 78394,
+    "signal": 0.315,
+    "urgency": 3
+  },
+  {
+    "id": "position-012",
+    "exposure": 26457,
+    "signal": 0.589,
+    "urgency": 2
+  },
+  {
+    "id": "position-013",
+    "exposure": 79708,
+    "signal": 0.59,
+    "urgency": 8
+  },
+  {
+    "id": "position-014",
+    "exposure": 44117,
+    "signal": 0.377,
+    "urgency": 2
+  },
+  {
+    "id": "position-015",
+    "exposure": 48266,
+    "signal": 0.507,
+    "urgency": 4
+  },
+  {
+    "id": "position-016",
+    "exposure": 70105,
+    "signal": 0.692,
+    "urgency": 3
+  },
+  {
+    "id": "position-017",
+    "exposure": 52486,
+    "signal": 0.857,
+    "urgency": 8
+  },
+  {
+    "id": "position-018",
+    "exposure": 89366,
+    "signal": 0.174,
+    "urgency": 6
+  },
+  {
+    "id": "position-019",
+    "exposure": 6853,
+    "signal": 0.91,
+    "urgency": 8
+  },
+  {
+    "id": "position-020",
+    "exposure": 50617,
+    "signal": 0.453,
+    "urgency": 6
+  },
+  {
+    "id": "position-021",
+    "exposure": 22439,
+    "signal": 0.179,
+    "urgency": 6
+  },
+  {
+    "id": "position-022",
+    "exposure": 50787,
+    "signal": 0.643,
+    "urgency": 6
+  },
+  {
+    "id": "position-023",
+    "exposure": 37789,
+    "signal": 0.278,
+    "urgency": 5
+  },
+  {
+    "id": "position-024",
+    "exposure": 69248,
+    "signal": 0.151,
+    "urgency": 3
+  }
+]
